@@ -87,6 +87,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/ankandutta07/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0389-find-the-difference](https://github.com/ankandutta07/Leetcode/tree/master/0389-find-the-difference) |
 | [0796-rotate-string](https://github.com/ankandutta07/Leetcode/tree/master/0796-rotate-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/ankandutta07/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/ankandutta07/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ankandutta07/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Trie
