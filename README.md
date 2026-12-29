@@ -12,6 +12,7 @@
 | [0260-single-number-iii](https://github.com/ankandutta07/Leetcode/tree/master/0260-single-number-iii) |
 | [0283-move-zeroes](https://github.com/ankandutta07/Leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/ankandutta07/Leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0575-distribute-candies](https://github.com/ankandutta07/Leetcode/tree/master/0575-distribute-candies) |
 | [0643-maximum-average-subarray-i](https://github.com/ankandutta07/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/ankandutta07/Leetcode/tree/master/0724-find-pivot-index) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ankandutta07/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -102,6 +103,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ankandutta07/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0219-contains-duplicate-ii](https://github.com/ankandutta07/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0389-find-the-difference](https://github.com/ankandutta07/Leetcode/tree/master/0389-find-the-difference) |
+| [0575-distribute-candies](https://github.com/ankandutta07/Leetcode/tree/master/0575-distribute-candies) |
 | [1512-number-of-good-pairs](https://github.com/ankandutta07/Leetcode/tree/master/1512-number-of-good-pairs) |
 ## Bit Manipulation
 |  |
